@@ -4,6 +4,7 @@ Aplicação Android de participação cívica desenvolvida em **Kotlin** e **Jet
 
 Permite aos munícipes reportar ocorrências urbanas georreferenciadas e acompanhar a sua resolução em tempo real, enquanto os operadores municipais gerem o ciclo de vida completo de cada ocorrência.
 
+> **Nota final:** 20/20 valores.
 ---
 
 ## Funcionalidades principais
